@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "776588701889",
+    "project_id": "library-app-f2826",
+    "storage_bucket": "library-app-f2826.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:776588701889:android:4765aa4457ec5ecfbb6440",
+        "android_client_info": {
+          "package_name": "com.example.library_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAosQElcQx0r0RQAaPn688O7L-_G4lKL8g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
